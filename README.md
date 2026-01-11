@@ -32,7 +32,7 @@ DinoGestures/
 ```
 
 ## How to run
--- Clone and fork
+- Clone and fork
 -- Create a venv
--- Install the requirements
--- Run ```python main.py```
+- Install the requirements
+- Run ```python main.py```
